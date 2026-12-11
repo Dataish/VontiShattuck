@@ -1,12 +1,12 @@
 # Vonti Shattuck
 
-Personal website for Vonti Shattuck, Social Impact Strategist.
+Personal website for Vonti Shattuck, Data & Technology Strategist.
 
 It is a single static page (`index.html`) with no build step. Open it in a browser to preview it.
 
-## Portrait
+## Images
 
-The hero section loads `portrait.jpg` from the repository root. Add that image here (portrait orientation, roughly 4:5) for it to appear.
+The hero portrait is `images/portrait.jpeg`. To change it, replace that file and keep the same name.
 
 ## Publishing with GitHub Pages
 
